@@ -5,533 +5,212 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ITパスポート 英語略語 一問一答</title>
   <style>
-    :root {
-      --bg: #f4f7fb;
-      --surface: #ffffff;
-      --surface-subtle: #eef2f7;
-      --text: #1e293b;
-      --text-muted: #64748b;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --primary-soft: #eff6ff;
-      --success: #16a34a;
-      --success-soft: #dcfce7;
-      --warning: #d97706;
-      --warning-soft: #fef3c7;
-      --danger: #dc2626;
-      --danger-soft: #fee2e2;
-      --border: #e2e8f0;
-      --radius: 14px;
-      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-    }
-
     * {
       box-sizing: border-box;
     }
-
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      background: #f5f7fa;
+      color: #1e293b;
       line-height: 1.6;
-      padding: 20px 14px 64px;
+      padding: 20px 14px 48px;
     }
-
     .container {
-      max-width: 780px;
+      max-width: 640px;
       margin: 0 auto;
     }
-
     header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-size: 1.4rem;
-      margin: 0;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .badge {
-      font-size: 0.75rem;
-      font-weight: 700;
-      background: var(--primary-soft);
-      color: var(--primary);
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      background: var(--surface);
-      padding: 12px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      text-align: center;
       margin-bottom: 16px;
     }
-
-    select, button, input, textarea {
-      font-family: inherit;
-      font-size: 0.9rem;
+    h1 {
+      font-size: 1.3rem;
+      margin: 0 0 12px;
     }
-
-    select, input, textarea {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      background: var(--surface);
-      color: var(--text);
-    }
-
-    button {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      background: var(--surface);
-      color: var(--text);
-      cursor: pointer;
-      font-weight: 600;
-      transition: all 0.15s ease;
-    }
-
-    button:hover {
-      background: var(--surface-subtle);
-    }
-
-    button.primary {
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-    }
-
-    button.primary:hover {
-      background: var(--primary-hover);
-    }
-
-    button.active {
-      background: var(--primary-soft);
-      color: var(--primary);
-      border-color: var(--primary);
-    }
-
-    .stats-bar {
+    .controls {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-      padding: 0 4px;
-    }
-
-    .card-panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 24px;
-      margin-bottom: 20px;
-    }
-
-    .meta-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      justify-content: center;
       gap: 8px;
       margin-bottom: 14px;
-      font-size: 0.8rem;
-      color: var(--text-muted);
     }
-
-    .cat-pill {
-      background: var(--surface-subtle);
-      color: var(--text);
-      padding: 2px 10px;
-      border-radius: 999px;
+    button, select {
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      cursor: pointer;
       font-weight: 600;
     }
-
-    .status-pill {
-      padding: 2px 10px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.78rem;
+    button:hover {
+      background: #f1f5f9;
     }
-
-    .status-mastered {
-      background: var(--success-soft);
-      color: var(--success);
+    button.active {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
     }
-
-    .status-weak {
-      background: var(--warning-soft);
-      color: var(--warning);
+    button.primary {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
     }
-
-    .status-none {
-      background: var(--surface-subtle);
-      color: var(--text-muted);
+    button.primary:hover {
+      background: #1d4ed8;
     }
-
-    .flashcard {
-      min-height: 210px;
+    .status-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 10px;
+      padding: 0 4px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 28px 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    .flash-box {
+      min-height: 200px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       text-align: center;
-      border: 2px dashed var(--border);
+      border: 2px dashed #cbd5e1;
       border-radius: 12px;
-      padding: 24px 18px;
+      padding: 24px 16px;
       cursor: pointer;
-      transition: border-color 0.2s, background 0.2s;
       user-select: none;
     }
-
-    .flashcard:hover {
-      border-color: var(--primary);
-      background: #fafcff;
+    .flash-box:hover {
+      border-color: #2563eb;
+      background: #f8fafc;
     }
-
-    .prompt-label {
+    .hint-label {
       font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-bottom: 6px;
+      color: #64748b;
+      margin-bottom: 8px;
     }
-
-    .prompt-main {
-      font-size: 1.85rem;
+    .question-text {
+      font-size: 1.9rem;
       font-weight: 800;
       letter-spacing: 0.02em;
-      margin-bottom: 6px;
     }
-
-    .prompt-sub {
-      font-size: 0.95rem;
-      color: var(--text-muted);
+    .question-text.sub-mode {
+      font-size: 1.35rem;
     }
-
-    .answer-box {
-      margin-top: 18px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
+    .answer-area {
       width: 100%;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid #e2e8f0;
       text-align: left;
     }
-
-    .answer-title {
-      font-size: 1.25rem;
+    .ans-main {
+      font-size: 1.2rem;
       font-weight: 700;
-      color: var(--primary);
+      color: #2563eb;
       margin-bottom: 4px;
     }
-
-    .spell-text {
-      font-size: 0.9rem;
-      color: var(--text-muted);
+    .ans-spell {
+      font-size: 0.92rem;
+      color: #475569;
       font-style: italic;
       margin-bottom: 8px;
     }
-
-    .desc-text {
-      margin: 6px 0 10px;
-      font-size: 0.96rem;
+    .ans-desc {
+      font-size: 0.95rem;
+      margin: 4px 0 8px;
     }
-
-    .related-text {
+    .ans-related {
       font-size: 0.85rem;
-      color: var(--text-muted);
+      color: #64748b;
     }
-
-    .quiz-options {
+    .options {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin-top: 16px;
-    }
-
-    @media (min-width: 600px) {
-      .quiz-options {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .option-btn {
-      text-align: left;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1.5px solid var(--border);
-      background: var(--surface);
-      font-weight: 600;
-      line-height: 1.4;
-    }
-
-    .option-btn.correct {
-      background: var(--success-soft);
-      border-color: var(--success);
-      color: #14532d;
-    }
-
-    .option-btn.wrong {
-      background: var(--danger-soft);
-      border-color: var(--danger);
-      color: #7f1d1d;
-    }
-
-    .feedback-banner {
-      margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-    }
-
-    .feedback-ok {
-      background: var(--success-soft);
-      color: #14532d;
-    }
-
-    .feedback-ng {
-      background: var(--danger-soft);
-      color: #7f1d1d;
-    }
-
-    .action-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
       gap: 10px;
       margin-top: 18px;
     }
-
-    .nav-group, .judge-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .btn-weak.active {
-      background: var(--warning-soft);
-      color: var(--warning);
-      border-color: var(--warning);
-    }
-
-    .btn-mastered.active {
-      background: var(--success-soft);
-      color: var(--success);
-      border-color: var(--success);
-    }
-
-    .section-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-      margin-bottom: 20px;
-    }
-
-    .section-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .section-header h2 {
-      font-size: 1.05rem;
-      margin: 0;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    @media (min-width: 600px) {
-      .form-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .form-full {
-        grid-column: 1 / -1;
-      }
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .field input, .field select, .field textarea {
-      width: 100%;
-    }
-
-    .vocab-list {
-      display: grid;
-      gap: 8px;
-      max-height: 360px;
-      overflow-y: auto;
-    }
-
-    .vocab-item {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
+    .opt-btn {
+      text-align: left;
+      padding: 12px 14px;
       border-radius: 10px;
-      background: #fafcff;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      line-height: 1.4;
     }
-
-    .vocab-item-main {
-      flex: 1 1 260px;
+    .opt-btn.correct {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #14532d;
     }
-
-    .vocab-abbr {
-      font-weight: 800;
-      margin-right: 6px;
+    .opt-btn.wrong {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #7f1d1d;
     }
-
-    .vocab-sub {
-      font-size: 0.85rem;
-      color: var(--text-muted);
+    .quiz-feedback {
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      font-size: 0.92rem;
     }
-
-    .vocab-actions {
+    .quiz-feedback.ok {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+    }
+    .quiz-feedback.ng {
+      background: #fef2f2;
+      border-color: #fecaca;
+    }
+    .nav-bar {
       display: flex;
-      gap: 6px;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 20px;
     }
-
-    .small-btn {
-      padding: 5px 9px;
-      font-size: 0.78rem;
-    }
-
-    .danger-btn:hover {
-      background: var(--danger-soft);
-      color: var(--danger);
-      border-color: var(--danger);
+    .nav-bar button {
+      flex: 1;
+      padding: 10px;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>ITパスポート 英語略語 一問一答 <span class="badge">v1.0</span></h1>
-      <div id="quizScoreBox" style="font-size: 0.88rem; font-weight: 700; color: var(--primary);"></div>
+      <h1>ITパスポート 英語略語 一問一答</h1>
     </header>
 
-    <div class="toolbar">
-      <button id="modeFlashBtn" class="active" onclick="setMode('flash')">フラッシュカード</button>
-      <button id="modeQuizBtn" onclick="setMode('quiz')">4択クイズ</button>
-
-      <select id="directionSelect" onchange="changeDirection()">
-        <option value="abbr-to-meaning">略語 → 意味・説明</option>
-        <option value="meaning-to-abbr">意味・説明 → 略語</option>
+    <div class="controls">
+      <button id="btnFlash" class="active" onclick="setMode('flash')">一問一答カード</button>
+      <button id="btnQuiz" onclick="setMode('quiz')">4択クイズ</button>
+      <select id="dirSelect" onchange="changeDirection()">
+        <option value="abbr-to-meaning">略語 → 意味</option>
+        <option value="meaning-to-abbr">意味 → 略語</option>
       </select>
-
-      <select id="categoryFilter" onchange="applyFilters()">
-        <option value="ALL">すべての分野</option>
-      </select>
-
-      <select id="statusFilter" onchange="applyFilters()">
-        <option value="ALL">すべての状態</option>
-        <option value="weak">苦手のみ</option>
-        <option value="unmastered">未習得（苦手＋未回答）</option>
-        <option value="mastered">覚えたのみ</option>
-      </select>
-
       <button onclick="shuffleDeck()">シャッフル</button>
     </div>
 
-    <div class="stats-bar">
-      <span id="progressText">0 / 0</span>
-      <span id="countsText">覚えた: 0 | 苦手: 0</span>
+    <div class="status-line">
+      <span id="counterText">1 / 10</span>
+      <span id="scoreText"></span>
     </div>
 
-    <div id="studyArea" class="card-panel"></div>
-
-    <div class="section-box">
-      <div class="section-header">
-        <h2>単語の追加・編集</h2>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button class="small-btn" onclick="document.getElementById('fileInput').click()">CSV / JSON 読込</button>
-          <button class="small-btn" onclick="exportJSON()">JSON 保存</button>
-          <button class="small-btn danger-btn" onclick="resetAllData()">初期データに戻す</button>
-          <input type="file" id="fileInput" accept=".csv,.json" style="display:none;" onchange="handleFileImport(event)" />
-        </div>
-      </div>
-
-      <div class="form-grid">
-        <div class="field">
-          <label for="fAbbr">略語（必須）</label>
-          <input id="fAbbr" placeholder="例: SCM" />
-        </div>
-        <div class="field">
-          <label for="fCategory">カテゴリー</label>
-          <select id="fCategory">
-            <option value="">未分類</option>
-            <option value="ストラテジ">ストラテジ</option>
-            <option value="マネジメント">マネジメント</option>
-            <option value="テクノロジ">テクノロジ</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="fSpell">スペルアウト</label>
-          <input id="fSpell" placeholder="例: Supply Chain Management" />
-        </div>
-        <div class="field">
-          <label for="fMeaning">意味（空欄でも可）</label>
-          <input id="fMeaning" placeholder="例: 供給連鎖管理" />
-        </div>
-        <div class="field form-full">
-          <label for="fDesc">説明</label>
-          <input id="fDesc" placeholder="例: 調達から販売までの流れを全体最適化する管理手法" />
-        </div>
-        <div class="field form-full">
-          <label for="fRelated">関連語</label>
-          <input id="fRelated" placeholder="例: ERP, CRM" />
-        </div>
-      </div>
-
-      <div style="display:flex; gap:8px;">
-        <button id="saveCardBtn" class="primary" onclick="saveCard()">単語を追加</button>
-        <button id="cancelEditBtn" style="display:none;" onclick="cancelEdit()">編集キャンセル</button>
-      </div>
-    </div>
-
-    <div class="section-box">
-      <div class="section-header">
-        <h2>登録済み単語一覧（<span id="totalCountLabel">0</span>件）</h2>
-        <input id="searchInput" placeholder="略語・意味・説明で検索..." oninput="renderVocabList()" style="min-width: 200px;" />
-      </div>
-      <div id="vocabList" class="vocab-list"></div>
-    </div>
+    <div id="app" class="card"></div>
   </div>
 
   <script>
-    const INITIAL_CARDS = [
+    const CARDS = [
   {
     "id": 1,
     "abbr": "CSR",
@@ -624,562 +303,85 @@
   }
 ];
 
-    const STORAGE_CARDS_KEY = "it_passport_vocab_cards_v1";
-    const STORAGE_STATUS_KEY = "it_passport_vocab_status_v1";
-
-    let cards = [];
-    let statusMap = {}; // id -> "mastered" | "weak"
-    let filteredIds = [];
-    let currentIndex = 0;
+    let deck = [...CARDS];
+    let index = 0;
     let mode = "flash"; // "flash" | "quiz"
     let direction = "abbr-to-meaning";
-    let showAnswer = false;
-    let editingId = null;
+    let revealed = false;
 
-    let quizState = {
+    let quiz = {
       options: [],
-      correctId: null,
       selectedId: null,
       score: 0,
-      answered: 0,
-      streak: 0
+      total: 0
     };
 
-    function loadState() {
-      try {
-        const savedCards = localStorage.getItem(STORAGE_CARDS_KEY);
-        cards = savedCards ? JSON.parse(savedCards) : structuredClone(INITIAL_CARDS);
-      } catch (e) {
-        cards = structuredClone(INITIAL_CARDS);
+    function getHeadline(card) {
+      return (card.meaning && card.meaning.trim()) ? card.meaning.trim() : card.desc.trim();
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
       }
-      try {
-        const savedStatus = localStorage.getItem(STORAGE_STATUS_KEY);
-        statusMap = savedStatus ? JSON.parse(savedStatus) : {};
-      } catch (e) {
-        statusMap = {};
-      }
-    }
-
-    function persistCards() {
-      localStorage.setItem(STORAGE_CARDS_KEY, JSON.stringify(cards));
-    }
-
-    function persistStatus() {
-      localStorage.setItem(STORAGE_STATUS_KEY, JSON.stringify(statusMap));
-    }
-
-    function getCategoryLabel(cat) {
-      return cat && cat.trim() ? cat.trim() : "未分類";
-    }
-
-    function getAnswerHeadline(card) {
-      if (card.meaning && card.meaning.trim()) return card.meaning.trim();
-      if (card.desc && card.desc.trim()) return card.desc.trim();
-      return card.spell || "解説未登録";
-    }
-
-    function refreshCategoryOptions() {
-      const select = document.getElementById("categoryFilter");
-      const prev = select.value;
-      const cats = Array.from(new Set(cards.map(c => getCategoryLabel(c.category))));
-      select.innerHTML = `<option value="ALL">すべての分野</option>` +
-        cats.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
-      if (cats.includes(prev)) select.value = prev;
-    }
-
-    function applyFilters() {
-      const catVal = document.getElementById("categoryFilter").value;
-      const stVal = document.getElementById("statusFilter").value;
-
-      filteredIds = cards
-        .filter(c => {
-          if (catVal !== "ALL" && getCategoryLabel(c.category) !== catVal) return false;
-          const st = statusMap[c.id] || "none";
-          if (stVal === "weak" && st !== "weak") return false;
-          if (stVal === "mastered" && st !== "mastered") return false;
-          if (stVal === "unmastered" && st === "mastered") return false;
-          return true;
-        })
-        .map(c => c.id);
-
-      if (currentIndex >= filteredIds.length) currentIndex = 0;
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderAll();
+      return copy;
     }
 
     function shuffleDeck() {
-      for (let i = filteredIds.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [filteredIds[i], filteredIds[j]] = [filteredIds[j], filteredIds[i]];
-      }
-      currentIndex = 0;
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderAll();
+      deck = shuffleArray(deck);
+      index = 0;
+      revealed = false;
+      setupQuiz();
+      render();
     }
 
-    function setMode(newMode) {
-      mode = newMode;
-      document.getElementById("modeFlashBtn").classList.toggle("active", mode === "flash");
-      document.getElementById("modeQuizBtn").classList.toggle("active", mode === "quiz");
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderStudyArea();
-      renderScoreBox();
+    function setMode(nextMode) {
+      mode = nextMode;
+      document.getElementById("btnFlash").classList.toggle("active", mode === "flash");
+      document.getElementById("btnQuiz").classList.toggle("active", mode === "quiz");
+      revealed = false;
+      setupQuiz();
+      render();
     }
 
     function changeDirection() {
-      direction = document.getElementById("directionSelect").value;
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderStudyArea();
+      direction = document.getElementById("dirSelect").value;
+      revealed = false;
+      setupQuiz();
+      render();
     }
 
-    function getCurrentCard() {
-      if (!filteredIds.length) return null;
-      const id = filteredIds[currentIndex];
-      return cards.find(c => c.id === id) || null;
+    function setupQuiz() {
+      const current = deck[index];
+      quiz.selectedId = null;
+      const others = shuffleArray(CARDS.filter(c => c.id !== current.id)).slice(0, 3);
+      quiz.options = shuffleArray([current, ...others]);
+    }
+
+    function chooseOption(id) {
+      if (quiz.selectedId !== null) return;
+      quiz.selectedId = id;
+      quiz.total += 1;
+      if (id === deck[index].id) {
+        quiz.score += 1;
+      }
+      render();
     }
 
     function nextCard() {
-      if (!filteredIds.length) return;
-      currentIndex = (currentIndex + 1) % filteredIds.length;
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderStudyArea();
-      renderStats();
+      index = (index + 1) % deck.length;
+      revealed = false;
+      setupQuiz();
+      render();
     }
 
     function prevCard() {
-      if (!filteredIds.length) return;
-      currentIndex = (currentIndex - 1 + filteredIds.length) % filteredIds.length;
-      showAnswer = false;
-      prepareQuizForCurrent();
-      renderStudyArea();
-      renderStats();
-    }
-
-    function toggleStatus(targetStatus) {
-      const card = getCurrentCard();
-      if (!card) return;
-      if (statusMap[card.id] === targetStatus) {
-        delete statusMap[card.id];
-      } else {
-        statusMap[card.id] = targetStatus;
-      }
-      persistStatus();
-      renderStudyArea();
-      renderStats();
-      renderVocabList();
-    }
-
-    function prepareQuizForCurrent() {
-      const card = getCurrentCard();
-      quizState.selectedId = null;
-      if (!card) {
-        quizState.options = [];
-        quizState.correctId = null;
-        return;
-      }
-      quizState.correctId = card.id;
-      const pool = cards.filter(c => c.id !== card.id);
-      for (let i = pool.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [pool[i], pool[j]] = [pool[j], pool[i]];
-      }
-      const distractors = pool.slice(0, 3);
-      const opts = [card, ...distractors];
-      for (let i = opts.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [opts[i], opts[j]] = [opts[j], opts[i]];
-      }
-      quizState.options = opts;
-    }
-
-    function selectQuizOption(chosenId) {
-      if (quizState.selectedId !== null) return;
-      quizState.selectedId = chosenId;
-      quizState.answered += 1;
-      if (chosenId === quizState.correctId) {
-        quizState.score += 1;
-        quizState.streak += 1;
-      } else {
-        quizState.streak = 0;
-        statusMap[quizState.correctId] = "weak";
-        persistStatus();
-      }
-      renderStudyArea();
-      renderStats();
-      renderScoreBox();
-      renderVocabList();
-    }
-
-    function resetQuizScore() {
-      quizState.score = 0;
-      quizState.answered = 0;
-      quizState.streak = 0;
-      renderScoreBox();
-    }
-
-    function renderScoreBox() {
-      const box = document.getElementById("quizScoreBox");
-      if (mode !== "quiz") {
-        box.innerHTML = "";
-        return;
-      }
-      box.innerHTML = `スコア: ${quizState.score} / ${quizState.answered}（連続: ${quizState.streak}） <button class="small-btn" onclick="resetQuizScore()">リセット</button>`;
-    }
-
-    function renderStats() {
-      const totalFiltered = filteredIds.length;
-      const pos = totalFiltered ? currentIndex + 1 : 0;
-      document.getElementById("progressText").textContent = `出題中: ${pos} / ${totalFiltered}（全${cards.length}語）`;
-
-      const masteredCount = cards.filter(c => statusMap[c.id] === "mastered").length;
-      const weakCount = cards.filter(c => statusMap[c.id] === "weak").length;
-      document.getElementById("countsText").textContent = `覚えた: ${masteredCount} | 苦手: ${weakCount}`;
-      document.getElementById("totalCountLabel").textContent = cards.length;
-    }
-
-    function renderStudyArea() {
-      const area = document.getElementById("studyArea");
-      const card = getCurrentCard();
-      if (!card) {
-        area.innerHTML = `<p style="text-align:center; color:var(--text-muted); margin:24px 0;">条件に一致する単語がありません。フィルターを変更するか、単語を追加してください。</p>`;
-        return;
-      }
-
-      const st = statusMap[card.id] || "none";
-      const statusBadge = st === "mastered"
-        ? `<span class="status-pill status-mastered">覚えた</span>`
-        : st === "weak"
-        ? `<span class="status-pill status-weak">苦手</span>`
-        : `<span class="status-pill status-none">未設定</span>`;
-
-      const isAbbrFirst = direction === "abbr-to-meaning";
-      const promptTitle = isAbbrFirst ? card.abbr : getAnswerHeadline(card);
-      const promptSub = isAbbrFirst
-        ? (card.spell ? card.spell : "")
-        : (card.meaning && card.meaning.trim() && card.desc ? card.desc : "");
-
-      let bodyHtml = "";
-      if (mode === "flash") {
-        let answerHtml = "";
-        if (showAnswer) {
-          const mainAns = isAbbrFirst ? getAnswerHeadline(card) : card.abbr;
-          const subDesc = isAbbrFirst
-            ? (card.meaning && card.meaning.trim() && card.desc ? `<p class="desc-text">${escapeHtml(card.desc)}</p>` : "")
-            : `<p class="desc-text">${escapeHtml(card.desc || "")}</p>`;
-          const spellLine = card.spell ? `<div class="spell-text">${escapeHtml(card.spell)}</div>` : "";
-          const relLine = card.related ? `<div class="related-text">関連語: ${escapeHtml(card.related)}</div>` : "";
-
-          answerHtml = `
-            <div class="answer-box">
-              <div class="answer-title">${escapeHtml(mainAns)}</div>
-              ${spellLine}
-              ${subDesc}
-              ${relLine}
-            </div>
-          `;
-        }
-
-        bodyHtml = `
-          <div class="flashcard" onclick="showAnswer = !showAnswer; renderStudyArea();">
-            <div class="prompt-label">${isAbbrFirst ? "略語から意味を思い出そう（タップで解答表示）" : "意味・説明から略語を思い出そう（タップで解答表示）"}</div>
-            <div class="prompt-main">${escapeHtml(promptTitle)}</div>
-            ${promptSub ? `<div class="prompt-sub">${escapeHtml(promptSub)}</div>` : ""}
-            ${answerHtml}
-          </div>
-        `;
-      } else {
-        const optionsHtml = quizState.options.map(opt => {
-          const label = isAbbrFirst ? getAnswerHeadline(opt) : opt.abbr;
-          let cls = "option-btn";
-          if (quizState.selectedId !== null) {
-            if (opt.id === quizState.correctId) cls += " correct";
-            else if (opt.id === quizState.selectedId) cls += " wrong";
-          }
-          return `<button class="${cls}" onclick="selectQuizOption(${opt.id})">${escapeHtml(label)}</button>`;
-        }).join("");
-
-        let feedbackHtml = "";
-        if (quizState.selectedId !== null) {
-          const ok = quizState.selectedId === quizState.correctId;
-          feedbackHtml = `
-            <div class="feedback-banner ${ok ? "feedback-ok" : "feedback-ng"}">
-              <strong>${ok ? "正解！" : "不正解（苦手に自動登録しました）"}</strong><br/>
-              略語: <strong>${escapeHtml(card.abbr)}</strong>
-              ${card.spell ? `（${escapeHtml(card.spell)}）` : ""}<br/>
-              意味・説明: ${escapeHtml(getAnswerHeadline(card))}${card.meaning && card.desc ? ` — ${escapeHtml(card.desc)}` : ""}
-              ${card.related ? `<br/>関連語: ${escapeHtml(card.related)}` : ""}
-            </div>
-          `;
-        }
-
-        bodyHtml = `
-          <div>
-            <div class="prompt-label">${isAbbrFirst ? "この略語の意味・説明として最も適切なものは？" : "この内容にあてはまる略語は？"}</div>
-            <div class="prompt-main" style="font-size:1.5rem;">${escapeHtml(promptTitle)}</div>
-            ${promptSub ? `<div class="prompt-sub">${escapeHtml(promptSub)}</div>` : ""}
-            <div class="quiz-options">${optionsHtml}</div>
-            ${feedbackHtml}
-          </div>
-        `;
-      }
-
-      area.innerHTML = `
-        <div class="meta-row">
-          <span class="cat-pill">${escapeHtml(getCategoryLabel(card.category))}</span>
-          ${statusBadge}
-        </div>
-        ${bodyHtml}
-        <div class="action-row">
-          <div class="nav-group">
-            <button onclick="prevCard()">← 前へ</button>
-            <button class="primary" onclick="nextCard()">次へ →</button>
-          </div>
-          <div class="judge-group">
-            <button class="btn-weak ${st === "weak" ? "active" : ""}" onclick="toggleStatus('weak')">苦手</button>
-            <button class="btn-mastered ${st === "mastered" ? "active" : ""}" onclick="toggleStatus('mastered')">覚えた</button>
-          </div>
-        </div>
-      `;
-    }
-
-    function saveCard() {
-      const abbr = document.getElementById("fAbbr").value.trim();
-      if (!abbr) {
-        alert("略語を入力してください。");
-        return;
-      }
-      const payload = {
-        abbr,
-        category: document.getElementById("fCategory").value.trim(),
-        spell: document.getElementById("fSpell").value.trim(),
-        meaning: document.getElementById("fMeaning").value.trim(),
-        desc: document.getElementById("fDesc").value.trim(),
-        related: document.getElementById("fRelated").value.trim()
-      };
-
-      if (editingId !== null) {
-        const idx = cards.findIndex(c => c.id === editingId);
-        if (idx !== -1) {
-          cards[idx] = { ...cards[idx], ...payload };
-        }
-        editingId = null;
-        document.getElementById("saveCardBtn").textContent = "単語を追加";
-        document.getElementById("cancelEditBtn").style.display = "none";
-      } else {
-        const nextId = cards.length ? Math.max(...cards.map(c => c.id)) + 1 : 1;
-        cards.push({ id: nextId, ...payload });
-      }
-
-      persistCards();
-      clearForm();
-      refreshCategoryOptions();
-      applyFilters();
-    }
-
-    function startEdit(id) {
-      const card = cards.find(c => c.id === id);
-      if (!card) return;
-      editingId = id;
-      document.getElementById("fAbbr").value = card.abbr || "";
-      document.getElementById("fCategory").value = card.category || "";
-      document.getElementById("fSpell").value = card.spell || "";
-      document.getElementById("fMeaning").value = card.meaning || "";
-      document.getElementById("fDesc").value = card.desc || "";
-      document.getElementById("fRelated").value = card.related || "";
-      document.getElementById("saveCardBtn").textContent = "変更を保存";
-      document.getElementById("cancelEditBtn").style.display = "inline-block";
-      window.scrollTo({ top: document.getElementById("fAbbr").offsetTop - 80, behavior: "smooth" });
-    }
-
-    function cancelEdit() {
-      editingId = null;
-      clearForm();
-      document.getElementById("saveCardBtn").textContent = "単語を追加";
-      document.getElementById("cancelEditBtn").style.display = "none";
-    }
-
-    function clearForm() {
-      ["fAbbr", "fSpell", "fMeaning", "fDesc", "fRelated"].forEach(id => {
-        document.getElementById(id).value = "";
-      });
-      document.getElementById("fCategory").value = "";
-    }
-
-    function deleteCard(id) {
-      if (!confirm("この単語を削除しますか？")) return;
-      cards = cards.filter(c => c.id !== id);
-      delete statusMap[id];
-      if (editingId === id) cancelEdit();
-      persistCards();
-      persistStatus();
-      refreshCategoryOptions();
-      applyFilters();
-    }
-
-    function renderVocabList() {
-      const q = document.getElementById("searchInput").value.trim().toLowerCase();
-      const listEl = document.getElementById("vocabList");
-      const matched = cards.filter(c => {
-        if (!q) return true;
-        return [c.abbr, c.spell, c.meaning, c.desc, c.related, c.category]
-          .some(v => (v || "").toLowerCase().includes(q));
-      });
-
-      if (!matched.length) {
-        listEl.innerHTML = `<div style="color:var(--text-muted); font-size:0.9rem;">該当する単語がありません。</div>`;
-        return;
-      }
-
-      listEl.innerHTML = matched.map(c => {
-        const st = statusMap[c.id];
-        const stLabel = st === "mastered" ? " [覚えた]" : st === "weak" ? " [苦手]" : "";
-        return `
-          <div class="vocab-item">
-            <div class="vocab-item-main">
-              <span class="vocab-abbr">${escapeHtml(c.abbr)}</span>
-              <span class="cat-pill" style="font-size:0.72rem;">${escapeHtml(getCategoryLabel(c.category))}</span>
-              <span style="font-size:0.82rem; font-weight:700;">${escapeHtml(stLabel)}</span>
-              <div class="vocab-sub">${escapeHtml(getAnswerHeadline(c))}${c.spell ? ` / ${escapeHtml(c.spell)}` : ""}</div>
-            </div>
-            <div class="vocab-actions">
-              <button class="small-btn" onclick="startEdit(${c.id})">編集</button>
-              <button class="small-btn danger-btn" onclick="deleteCard(${c.id})">削除</button>
-            </div>
-          </div>
-        `;
-      }).join("");
-    }
-
-    function exportJSON() {
-      const blob = new Blob([JSON.stringify(cards, null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "it-passport-vocab.json";
-      a.click();
-      URL.revokeObjectURL(url);
-    }
-
-    function handleFileImport(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        const text = e.target.result;
-        try {
-          if (file.name.toLowerCase().endsWith(".json")) {
-            const parsed = JSON.parse(text);
-            if (!Array.isArray(parsed)) throw new Error("配列形式ではありません");
-            let nextId = cards.length ? Math.max(...cards.map(c => c.id)) + 1 : 1;
-            const imported = parsed
-              .filter(item => item && (item.abbr || item["略語"]))
-              .map(item => ({
-                id: nextId++,
-                abbr: String(item.abbr || item["略語"] || "").trim(),
-                spell: String(item.spell || item["スペル"] || item["スペルアウト"] || "").trim(),
-                meaning: String(item.meaning || item["意味"] || "").trim(),
-                desc: String(item.desc || item["説明"] || "").trim(),
-                related: String(item.related || item["関連語"] || "").trim(),
-                category: String(item.category || item["カテゴリー"] || item["分野"] || "").trim()
-              }));
-            cards = [...cards, ...imported];
-          } else {
-            const rows = parseCSV(text);
-            if (rows.length < 2) throw new Error("データ行がありません");
-            const headers = rows[0].map(h => h.trim());
-            const idxOf = (names) => headers.findIndex(h => names.includes(h));
-            const iAbbr = idxOf(["略語", "abbr"]);
-            const iSpell = idxOf(["スペル", "スペルアウト", "spell"]);
-            const iMeaning = idxOf(["意味", "meaning"]);
-            const iDesc = idxOf(["説明", "desc"]);
-            const iRelated = idxOf(["関連語", "related"]);
-            const iCat = idxOf(["カテゴリー", "分野", "category"]);
-
-            let nextId = cards.length ? Math.max(...cards.map(c => c.id)) + 1 : 1;
-            const imported = [];
-            for (let r = 1; r < rows.length; r++) {
-              const row = rows[r];
-              const abbr = iAbbr >= 0 ? (row[iAbbr] || "").trim() : "";
-              if (!abbr) continue;
-              imported.push({
-                id: nextId++,
-                abbr,
-                spell: iSpell >= 0 ? (row[iSpell] || "").trim() : "",
-                meaning: iMeaning >= 0 ? (row[iMeaning] || "").trim() : "",
-                desc: iDesc >= 0 ? (row[iDesc] || "").trim() : "",
-                related: iRelated >= 0 ? (row[iRelated] || "").trim() : "",
-                category: iCat >= 0 ? (row[iCat] || "").trim() : ""
-              });
-            }
-            cards = [...cards, ...imported];
-          }
-          persistCards();
-          refreshCategoryOptions();
-          applyFilters();
-          alert("読み込みが完了しました！");
-        } catch (err) {
-          alert("読み込みに失敗しました: " + err.message);
-        }
-        event.target.value = "";
-      };
-      reader.readAsText(file, "UTF-8");
-    }
-
-    function parseCSV(text) {
-      const rows = [];
-      let row = [];
-      let cur = "";
-      let inQuotes = false;
-      for (let i = 0; i < text.length; i++) {
-        const ch = text[i];
-        const next = text[i + 1];
-        if (inQuotes) {
-          if (ch === '"' && next === '"') {
-            cur += '"';
-            i++;
-          } else if (ch === '"') {
-            inQuotes = false;
-          } else {
-            cur += ch;
-          }
-        } else {
-          if (ch === '"') {
-            inQuotes = true;
-          } else if (ch === ',') {
-            row.push(cur);
-            cur = "";
-          } else if (ch === '\n' || (ch === '\r' && next === '\n')) {
-            row.push(cur);
-            rows.push(row);
-            row = [];
-            cur = "";
-            if (ch === '\r') i++;
-          } else {
-            cur += ch;
-          }
-        }
-      }
-      if (cur.length > 0 || row.length > 0) {
-        row.push(cur);
-        rows.push(row);
-      }
-      return rows;
-    }
-
-    function resetAllData() {
-      if (!confirm("追加・編集した単語と学習記録をすべてリセットして初期10語に戻しますか？")) return;
-      localStorage.removeItem(STORAGE_CARDS_KEY);
-      localStorage.removeItem(STORAGE_STATUS_KEY);
-      cards = structuredClone(INITIAL_CARDS);
-      statusMap = {};
-      currentIndex = 0;
-      refreshCategoryOptions();
-      applyFilters();
+      index = (index - 1 + deck.length) % deck.length;
+      revealed = false;
+      setupQuiz();
+      render();
     }
 
     function escapeHtml(str) {
@@ -1191,16 +393,88 @@
         .replace(/'/g, "&#39;");
     }
 
-    function renderAll() {
-      renderStats();
-      renderStudyArea();
-      renderScoreBox();
-      renderVocabList();
+    function render() {
+      const card = deck[index];
+      const isAbbrFirst = direction === "abbr-to-meaning";
+
+      document.getElementById("counterText").textContent = `${index + 1} / ${deck.length}`;
+      document.getElementById("scoreText").textContent = mode === "quiz"
+        ? `正解数: ${quiz.score} / ${quiz.total}`
+        : "";
+
+      const promptText = isAbbrFirst ? card.abbr : getHeadline(card);
+      const app = document.getElementById("app");
+
+      if (mode === "flash") {
+        let answerBlock = "";
+        if (revealed) {
+          const mainAnswer = isAbbrFirst ? getHeadline(card) : card.abbr;
+          const extraDesc = (isAbbrFirst && card.meaning && card.desc)
+            ? `<div class="ans-desc">${escapeHtml(card.desc)}</div>`
+            : (!isAbbrFirst && card.desc ? `<div class="ans-desc">${escapeHtml(card.desc)}</div>` : "");
+          const spellLine = card.spell ? `<div class="ans-spell">${escapeHtml(card.spell)}</div>` : "";
+          const relLine = card.related ? `<div class="ans-related">関連語: ${escapeHtml(card.related)}</div>` : "";
+
+          answerBlock = `
+            <div class="answer-area">
+              <div class="ans-main">${escapeHtml(mainAnswer)}</div>
+              ${spellLine}
+              ${extraDesc}
+              ${relLine}
+            </div>
+          `;
+        }
+
+        app.innerHTML = `
+          <div class="flash-box" onclick="revealed = !revealed; render();">
+            <div class="hint-label">${isAbbrFirst ? "タップして答えを表示" : "この意味の略語は？（タップで表示）"}</div>
+            <div class="question-text ${isAbbrFirst ? "" : "sub-mode"}">${escapeHtml(promptText)}</div>
+            ${answerBlock}
+          </div>
+          <div class="nav-bar">
+            <button onclick="prevCard()">← 前へ</button>
+            <button class="primary" onclick="nextCard()">次へ →</button>
+          </div>
+        `;
+      } else {
+        const optionsHtml = quiz.options.map(opt => {
+          const label = isAbbrFirst ? getHeadline(opt) : opt.abbr;
+          let cls = "opt-btn";
+          if (quiz.selectedId !== null) {
+            if (opt.id === card.id) cls += " correct";
+            else if (opt.id === quiz.selectedId) cls += " wrong";
+          }
+          return `<button class="${cls}" onclick="chooseOption(${opt.id})">${escapeHtml(label)}</button>`;
+        }).join("");
+
+        let feedback = "";
+        if (quiz.selectedId !== null) {
+          const isOk = quiz.selectedId === card.id;
+          feedback = `
+            <div class="quiz-feedback ${isOk ? "ok" : "ng"}">
+              <strong>${isOk ? "正解！" : "不正解"}</strong><br/>
+              <strong>${escapeHtml(card.abbr)}</strong>${card.spell ? `（${escapeHtml(card.spell)}）` : ""}<br/>
+              ${escapeHtml(getHeadline(card))}${card.meaning && card.desc ? `：${escapeHtml(card.desc)}` : ""}
+              ${card.related ? `<br/>関連語: ${escapeHtml(card.related)}` : ""}
+            </div>
+          `;
+        }
+
+        app.innerHTML = `
+          <div class="hint-label">${isAbbrFirst ? "意味として正しいものを選択" : "あてはまる略語を選択"}</div>
+          <div class="question-text ${isAbbrFirst ? "" : "sub-mode"}">${escapeHtml(promptText)}</div>
+          <div class="options">${optionsHtml}</div>
+          ${feedback}
+          <div class="nav-bar">
+            <button onclick="prevCard()">← 前へ</button>
+            <button class="primary" onclick="nextCard()">次へ →</button>
+          </div>
+        `;
+      }
     }
 
-    loadState();
-    refreshCategoryOptions();
-    applyFilters();
+    setupQuiz();
+    render();
   </script>
 </body>
 </html>
